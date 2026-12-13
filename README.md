@@ -1,6 +1,6 @@
 # Banco paramétrico
 
-Web de presentación de un proyecto de curso de FP de Carpintería y Mueble: cada equipo diseña un banco de formas orgánicas a partir de unas pocas secciones dibujadas en AutoCAD, y un algoritmo en Grasshopper (Rhinoceros) genera todas las piezas, las numera, calcula los pasadores y las coloca en los tableros.
+Web de presentación de un proyecto del curso de FP de Carpintería Salesianos Pamplona, Diciembre de 2026: cada equipo diseña un banco de formas orgánicas a partir de unas pocas secciones dibujadas en AutoCAD, y un algoritmo en Grasshopper (Rhinoceros) genera todas las piezas, las numera, calcula los pasadores y las coloca en los tableros.
 
 **Ver la web:** https://TU-USUARIO.github.io/banco-parametrico/
 
