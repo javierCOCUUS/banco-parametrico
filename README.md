@@ -15,7 +15,7 @@ Los precios y tiempos que trae son valores de ejemplo; cada usuario puede poner 
 
 ## Entidades participantes
 
-Gobierno de Navarra · BAI Building & Architecture Institute · Salesianos Pamplona · Phenomenon Robotics
+Servicio Navarro de Empleo · Gobierno de Navarra · BAI Building & Architecture Institute · Salesianos Pamplona · Phenomenon Robotics · Marca Navarra
 
 ## Uso
 
